@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="407" viewBox="0 0 1000 407" role="img" aria-label="Developer tools &amp; CI/CD. repo-release-tools. Branch and commit policy, semantic versioning and changelog checks in local workflows and CI. Example commands: rrt git doctor, rrt release check and rrt bump patch.">
+  <rect width="1000" height="407" fill="#171717"/>
+  <text x="38" y="43" font-size="28" font-weight="600" fill="#bdbdbd" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">Developer tools &amp; CI/CD</text>
+  <path d="M38 63H962" stroke="#444444" stroke-width="1"/>
+  <text x="38" y="124" font-size="39" font-weight="650" fill="#fafafa" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">repo-release-tools</text>
+  <path d="M930 122l22 -22m-15 0h15v15" fill="none" stroke="#bdbdbd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="38" y="170" font-size="28" font-weight="400" fill="#bdbdbd" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">Branch and commit policy, semantic versioning</text>
+  <text x="38" y="206" font-size="28" font-weight="400" fill="#bdbdbd" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">and changelog checks in local workflows and CI.</text>
+  <svg id="illustration" x="0" y="227" width="1000" height="166" viewBox="0 0 1000 166">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .step { animation: focus 10s ease-in-out infinite; }
+      .check { animation-delay: 2.2s; }
+      .bump { animation-delay: 4.4s; }
+      @keyframes focus { 0%, 30%, 100% { opacity: .7; } 8%, 23% { opacity: 1; } }
+      #run { animation: run 10s ease-in-out infinite; }
+      @keyframes run { 0%, 6% { stroke-dashoffset: 400; } 58%, 85% { stroke-dashoffset: 0; opacity: 1; } 95%, 100% { opacity: 0; } }
+      #tag { animation: tag 10s ease-in-out infinite; }
+      @keyframes tag { 0%, 52%, 93%, 100% { opacity: .45; } 60%, 83% { opacity: 1; } }
+    }
+  </style>
+  <rect width="1000" height="166" fill="#171717"/>
+  <g font-family="Menlo, Consolas, monospace" font-size="32" fill="#fafafa">
+    <text x="38" y="51" class="step">$ rrt git doctor</text>
+    <text x="38" y="96" class="step check">$ rrt release check</text>
+    <text x="38" y="141" class="step bump">$ rrt bump patch</text>
+  </g>
+  <g fill="none" stroke="#767676" stroke-width="3">
+    <path d="M511 111H893" stroke-dasharray="6 8"/>
+    <path d="M511 111H576C637 111 614 53 679 53H747C812 53 789 111 850 111H893"/>
+    <path id="run" d="M511 111H576C637 111 614 53 679 53H747C812 53 789 111 850 111H893" pathLength="400" stroke-dasharray="400" stroke="#fafafa" stroke-width="4"/>
+    <g fill="#171717" stroke="#fafafa" stroke-width="4">
+      <circle cx="576" cy="111" r="10"/>
+      <circle cx="679" cy="53" r="10"/>
+      <circle cx="747" cy="53" r="10"/>
+      <circle cx="850" cy="111" r="10"/>
+    </g>
+    <g id="tag" stroke="#fafafa" stroke-width="4" stroke-linejoin="round">
+      <path d="M893 111l31-31h33v33l-31 31Z"/>
+      <circle cx="943" cy="94" r="4"/>
+    </g>
+  </g>
+</svg>
+  <path d="M38 406H962" stroke="#444444" stroke-width="1"/>
+</svg>

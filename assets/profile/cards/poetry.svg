@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="73" viewBox="0 0 1000 73" role="img" aria-label="Poetry.">
+  <rect width="1000" height="73" fill="#171717"/>
+  <text x="38" y="42" font-size="30" font-weight="500" fill="#fafafa" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">Poetry</text>
+  <path d="M930 44l22 -22m-15 0h15v15" fill="none" stroke="#bdbdbd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 72H962" stroke="#444444" stroke-width="1"/>
+</svg>

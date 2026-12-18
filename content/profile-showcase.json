@@ -1,0 +1,69 @@
+{
+  "starLabels": {
+    "SpectraFit": "Spectral fitting in Python",
+    "TanabeSugano": "Ligand field diagrams",
+    "mcp-server-analyzer": "Python analysis · Ruff, ty, Vulture",
+    "bashplot": "Terminal plots",
+    "mcp-ai-agent-guidelines": "Planning and code review",
+    "RBF_NetworkFitting": "Radial basis function networks"
+  },
+  "sections": [
+    {
+      "id": "agents",
+      "title": "Coding agents & MCP",
+      "items": [
+        {
+          "id": "loom",
+          "title": "loom",
+          "url": "https://github.com/Anselmoo/loom#example",
+          "lines": ["Decisions, rejected alternatives and test evidence", "for every agent-driven change."],
+          "illustration": "loom.svg",
+          "detail": "Example · decision D-001 defines the JSON bytes field.",
+          "altDetail": "The string café followed by a newline is five characters but six UTF-8 bytes. Counting characters fails the test."
+        },
+        {"id":"guidelines","title":"MCP AI Agent Guidelines","url":"https://github.com/Anselmoo/mcp-ai-agent-guidelines","lines":["Planning, review and governance tools in TypeScript."]},
+        {"id":"zen","title":"Zen of Languages","url":"https://github.com/Anselmoo/mcp-zen-of-languages","lines":["Language-aware code analysis for agents."]},
+        {"id":"bundles","title":"mcp2mcpb","url":"https://github.com/Anselmoo/mcp2mcpb","lines":["Package Python and npm MCP servers as extensions."]}
+      ]
+    },
+    {
+      "id":"developer",
+      "title":"Developer tools & CI/CD",
+      "items":[
+        {"id":"release","title":"repo-release-tools","url":"https://github.com/Anselmoo/repo-release-tools","lines":["Branch and commit policy, semantic versioning","and changelog checks in local workflows and CI."],"illustration":"release.svg","altDetail":"Example commands: rrt git doctor, rrt release check and rrt bump patch."},
+        {"id":"terminal","title":"bashplot","url":"https://github.com/Anselmoo/bashplot","lines":["Plot data directly in terminals, including over SSH."]},
+        {"id":"vsplot","title":"VSPlot","url":"https://github.com/Anselmoo/vsplot","lines":["Interactive charts and data exploration in VS Code."]},
+        {"id":"caligo","title":"Caligo","url":"https://github.com/Anselmoo/caligo-vscode-theme","lines":["VS Code themes generated using OKLCH color science."]}
+      ]
+    },
+    {
+      "id":"science",
+      "title":"Scientific computing",
+      "items":[
+        {"id":"spectrafit","title":"SpectraFit","url":"https://github.com/Anselmoo/SpectraFit","lines":["Fit overlapping peaks in Python and inspect residuals."],"illustration":"fit.svg","detail":"SpectraFit example 3 · fitted curve and residual","altDetail":"A spectral fit with the input points, fitted curve and residual on a separate scale."},
+        {"id":"spectrafit-paper","title":"SpectraFit · ACS Omega","url":"https://doi.org/10.1021/acsomega.3c09262","compact":true},
+        {"id":"spectrafit-data","title":"SpectraFit · Example data","url":"content/figures/spectrafit-example-3.csv","compact":true},
+        {"id":"core","title":"SpectraFit-Core","url":"https://github.com/Anselmoo/SpectraFit-Core","lines":["Rust solver, analytical Jacobians and typed Python API.","Link parameters by expressions across spectra."]},
+        {"id":"core-paper","title":"SpectraFit-Core · SoftwareX","url":"https://www.sciencedirect.com/science/article/pii/S2352711026008009","compact":true},
+        {"id":"core-repro","title":"Reproduce the NIST benchmarks","url":"https://github.com/Anselmoo/SpectraFit-Core-Reproducibility","compact":true},
+        {"id":"tanabe","title":"TanabeSugano","url":"https://github.com/Anselmoo/TanabeSugano","lines":["Ligand field energy levels for transition metal ions."]},
+        {"id":"tanabe-paper","title":"TanabeSugano · MCP research","url":"https://doi.org/10.26434/chemrxiv.15007941/v2","compact":true},
+        {"id":"optimizer","title":"Useful Optimizer","url":"https://github.com/Anselmoo/useful-optimizer","lines":["Optimization algorithms and benchmark functions."]}
+      ]
+    },
+    {
+      "id":"upstream",
+      "title":"Upstream contributions",
+      "items":[
+        {"id":"keras","title":"KerasTuner","url":"https://github.com/keras-team/keras-tuner/pull/843","compact":true},
+        {"id":"poetry","title":"Poetry","url":"https://github.com/python-poetry/poetry/pull/4967","compact":true},
+        {"id":"homebrew","title":"Homebrew","url":"https://github.com/Homebrew/homebrew-core/pull/234411","compact":true},
+        {"id":"orca","title":"ORCA External Tools","url":"https://doi.org/10.5281/zenodo.17961058","compact":true}
+      ]
+    }
+  ],
+  "links":[
+    {"id":"repositories","title":"Explore all repositories","url":"https://github.com/Anselmoo?tab=repositories","compact":true},
+    {"id":"publications","title":"Publications","url":"https://scholar.google.com/citations?user=5Qb8Jx0AAAAJ","compact":true}
+  ]
+}

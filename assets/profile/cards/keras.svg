@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="147" viewBox="0 0 1000 147" role="img" aria-label="Upstream contributions. KerasTuner.">
+  <rect width="1000" height="147" fill="#171717"/>
+  <text x="38" y="43" font-size="28" font-weight="600" fill="#bdbdbd" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">Upstream contributions</text>
+  <path d="M38 63H962" stroke="#444444" stroke-width="1"/>
+  <text x="38" y="116" font-size="30" font-weight="500" fill="#fafafa" text-anchor="start" style="font-family:Inter, Helvetica Neue, Arial, sans-serif">KerasTuner</text>
+  <path d="M930 118l22 -22m-15 0h15v15" fill="none" stroke="#bdbdbd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 146H962" stroke="#444444" stroke-width="1"/>
+</svg>
