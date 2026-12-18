@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The default build renders README.md and its local SVG cards from content/.
+// README.md is edited directly. The default build refreshes its artwork only.
 // Export the original long-form portfolio separately with
 // node _scripts/build-readme.mjs --portfolio > portfolio.md
 
@@ -14,7 +14,6 @@ import {
 
 if (!process.argv.includes("--portfolio")) {
   await import("./build-spectrum.mjs");
-  await import("./build-profile-showcase.mjs");
   process.exit(0);
 }
 
