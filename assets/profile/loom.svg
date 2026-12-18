@@ -2,14 +2,10 @@
   <title id="title">D-001 · Count the bytes in a UTF-8 string</title>
   <desc id="desc">For café followed by a newline, the test expects six bytes. Counting characters gives five. Encoding first gives six because é occupies two bytes, C3 and A9.</desc>
   <style>
-    svg { color: #202020; }
-    .paper { fill: #fafafa; }
+    svg { color: #fafafa; }
+    .paper { fill: #171717; }
     text { font-family: Menlo, Consolas, monospace; }
     .heading { font-family: Inter, Helvetica Neue, Arial, sans-serif; font-weight: 650; }
-    @media (prefers-color-scheme: dark) {
-      svg { color: #f6f6f6; }
-      .paper { fill: #202020; }
-    }
     @media (prefers-reduced-motion: no-preference) {
       .before { animation: before 10s ease-in-out infinite; }
       .after { animation: after 10s ease-in-out infinite; }
@@ -32,7 +28,7 @@
     <path id="links" d="M364 158V204 M438 158V204 M512 158V204 M734 158V204"/>
     <path id="pair" d="M623 158C623 181 586 181 586 204 M623 158C623 181 660 181 660 204"/>
   </defs>
-  <rect class="paper" width="1000" height="300"/>
+  <rect width="1000" height="300" fill="#171717"/>
   <g fill="currentColor" font-size="26">
     <text x="34" y="51" opacity=".74">D-001</text>
     <text class="heading" x="146" y="52" font-size="32">Count UTF-8 bytes</text>

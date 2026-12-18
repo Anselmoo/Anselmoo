@@ -2,6 +2,7 @@
 // The input is SpectraFit 1.5.2, examples/example_3 (see content/figures.json).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
+const background = "#171717";
 const root = new URL("../", import.meta.url);
 const read = path => readFileSync(new URL(path, root), "utf8");
 const { figures } = JSON.parse(read("content/figures.json"));
@@ -70,15 +71,15 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.
     <clipPath id="crop"><rect x="115" width="893" height="288"/></clipPath>
     <path id="tree" d="M-5 129H115 M-5 129H8C65 129 41 37 98 37H115 M-5 129H44C82 129 64 83 105 83H115 M-5 129H8C65 129 41 221 98 221H115 M-5 129H44C82 129 64 175 105 175H115"/>
   </defs>
-  <rect width="1200" height="288" fill="#171717"/>
+  <rect width="1200" height="288" fill="${background}"/>
   <g fill="none" stroke-width="1.25">
-    <g id="ridges" fill="#171717" stroke-width="1.65" stroke-linejoin="round" clip-path="url(#crop)">
+    <g id="ridges" fill="${background}" stroke-width="1.65" stroke-linejoin="round" clip-path="url(#crop)">
 ${ridges.join("\n")}
     </g>
     <use xlink:href="#tree" stroke="#aaa" stroke-width="2"/>
     <use id="branches" xlink:href="#tree" stroke="#fff" stroke-width="3.5" stroke-dasharray="24 286"/>
   </g>
-  <g fill="#171717" stroke="#eee" stroke-width="2.5">
+  <g fill="${background}" stroke="#eee" stroke-width="2.5">
     <circle cx="115" cy="37" r="6"/><circle cx="115" cy="83" r="6"/>
     <circle cx="115" cy="129" r="6"/><circle cx="115" cy="175" r="6"/><circle cx="115" cy="221" r="6"/>
   </g>
@@ -108,12 +109,7 @@ const plot = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" 
   <title id="title">SpectraFit example 3</title>
   <desc id="desc">Dots show the input data. The upper line is the four-component fit. The lower line shows fit minus data on a separate vertical scale.</desc>
   <style>
-    svg { color: #232323; }
-    rect { fill: #fafafa; }
-    @media (prefers-color-scheme: dark) {
-      svg { color: #fafafa; }
-      rect { fill: #232323; }
-    }
+    svg { color: #fafafa; }
     @media (prefers-reduced-motion: no-preference) {
       .trace { stroke-dasharray: 1000; animation: draw 12s ease-in-out infinite; }
       @keyframes draw {
@@ -123,7 +119,7 @@ const plot = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" 
       }
     }
   </style>
-  <rect width="1000" height="228"/>
+  <rect width="1000" height="228" fill="${background}"/>
   <g font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="29" fill="currentColor">
     <text x="34" y="65">Data</text>
     <text x="34" y="104">Fit</text>
