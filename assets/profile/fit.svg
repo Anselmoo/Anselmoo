@@ -2,12 +2,7 @@
   <title id="title">SpectraFit example 3</title>
   <desc id="desc">Dots show the input data. The upper line is the four-component fit. The lower line shows fit minus data on a separate vertical scale.</desc>
   <style>
-    svg { color: #232323; }
-    rect { fill: #fafafa; }
-    @media (prefers-color-scheme: dark) {
-      svg { color: #fafafa; }
-      rect { fill: #232323; }
-    }
+    svg { color: #fafafa; }
     @media (prefers-reduced-motion: no-preference) {
       .trace { stroke-dasharray: 1000; animation: draw 12s ease-in-out infinite; }
       @keyframes draw {
@@ -17,7 +12,7 @@
       }
     }
   </style>
-  <rect width="1000" height="228"/>
+  <rect width="1000" height="228" fill="#171717"/>
   <g font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="29" fill="currentColor">
     <text x="34" y="65">Data</text>
     <text x="34" y="104">Fit</text>
