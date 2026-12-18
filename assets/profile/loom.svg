@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">D-001 · Count the bytes in a UTF-8 string</title>
+  <desc id="desc">For café followed by a newline, the test expects six bytes. Counting characters gives five. Encoding first gives six because é occupies two bytes, C3 and A9.</desc>
+  <style>
+    svg { color: #202020; }
+    .paper { fill: #fafafa; }
+    text { font-family: Menlo, Consolas, monospace; }
+    .heading { font-family: Inter, Helvetica Neue, Arial, sans-serif; font-weight: 650; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f6f6f6; }
+      .paper { fill: #202020; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .before { animation: before 10s ease-in-out infinite; }
+      .after { animation: after 10s ease-in-out infinite; }
+      .pulse { animation: encode 10s ease-in-out infinite; stroke-dasharray: 66; }
+      .split { animation: split 10s ease-in-out infinite; }
+      @keyframes before { 0%, 100% { opacity: .78; } 10%, 28% { opacity: 1; } 45%, 90% { opacity: .65; } }
+      @keyframes after { 0%, 38%, 100% { opacity: .6; } 53%, 86% { opacity: 1; } }
+      @keyframes encode {
+        0%, 18% { stroke-dashoffset: 66; }
+        48%, 77% { stroke-dashoffset: 0; opacity: 1; }
+        94%, 100% { stroke-dashoffset: 0; opacity: 0; }
+      }
+      @keyframes split {
+        0%, 27%, 60%, 100% { transform: translateY(0); }
+        45% { transform: translateY(-6px); }
+      }
+    }
+  </style>
+  <defs>
+    <path id="links" d="M364 158V204 M438 158V204 M512 158V204 M734 158V204"/>
+    <path id="pair" d="M623 158C623 181 586 181 586 204 M623 158C623 181 660 181 660 204"/>
+  </defs>
+  <rect class="paper" width="1000" height="300"/>
+  <g fill="currentColor" font-size="26">
+    <text x="34" y="51" opacity=".74">D-001</text>
+    <text class="heading" x="146" y="52" font-size="32">Count UTF-8 bytes</text>
+    <text x="963" y="51" text-anchor="end">expected = 6</text>
+    <path d="M34 77H966" stroke="currentColor" opacity=".23"/>
+  </g>
+  <g fill="none" stroke="currentColor">
+    <use xlink:href="#links" stroke-width="1.6" stroke-dasharray="3 5" opacity=".45"/>
+    <use xlink:href="#pair" stroke-width="2" opacity=".65"/>
+    <use class="pulse" xlink:href="#links" stroke-width="2"/>
+    <use class="pulse" xlink:href="#pair" stroke-width="4"/>
+  </g>
+  <g fill="currentColor" text-anchor="middle" font-size="29">
+    <g class="before">
+      <text x="34" y="140" text-anchor="start" font-size="25">len(text)</text>
+      <g class="paper" stroke="currentColor" stroke-width="1.5">
+        <rect x="335" y="102" width="58" height="56" rx="5"/>
+        <rect x="409" y="102" width="58" height="56" rx="5"/>
+        <rect x="483" y="102" width="58" height="56" rx="5"/>
+        <rect x="705" y="102" width="58" height="56" rx="5"/>
+      </g>
+      <text x="364" y="140">c</text><text x="438" y="140">a</text>
+      <text x="512" y="140">f</text><text x="734" y="140">\n</text>
+      <rect x="557" y="102" width="132" height="56" rx="5"/>
+      <text x="623" y="140" class="paper">é</text>
+      <text x="832" y="140" font-weight="700">5</text>
+      <text x="966" y="140" text-anchor="end" font-size="26">FAIL</text>
+    </g>
+    <g class="after">
+      <text x="34" y="242" text-anchor="start" font-size="25">len(text.encode())</text>
+      <g class="paper" stroke="currentColor" stroke-width="1.5">
+        <rect x="335" y="204" width="58" height="56" rx="5"/>
+        <rect x="409" y="204" width="58" height="56" rx="5"/>
+        <rect x="483" y="204" width="58" height="56" rx="5"/>
+        <rect x="705" y="204" width="58" height="56" rx="5"/>
+      </g>
+      <text x="364" y="242">63</text><text x="438" y="242">61</text>
+      <text x="512" y="242">66</text><text x="734" y="242">0A</text>
+      <g class="split">
+        <rect x="557" y="204" width="58" height="56" rx="5"/>
+        <rect x="631" y="204" width="58" height="56" rx="5"/>
+        <text x="586" y="242" class="paper">C3</text><text x="660" y="242" class="paper">A9</text>
+      </g>
+      <text x="832" y="242" font-weight="700">6</text>
+      <text x="966" y="242" text-anchor="end" font-size="26" font-weight="700">PASS</text>
+    </g>
+  </g>
+</svg>
